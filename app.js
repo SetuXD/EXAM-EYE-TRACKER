@@ -19,7 +19,7 @@ faceMesh.setOptions({
 
 faceMesh.onResults(onResults);
 
-// Camera
+// camera
 const camera = new Camera(video, {
   onFrame: async () => {
     await faceMesh.send({ image: video });
@@ -105,3 +105,4 @@ function clearAlert() {
     alarmActive = false;
   }
 }
+
